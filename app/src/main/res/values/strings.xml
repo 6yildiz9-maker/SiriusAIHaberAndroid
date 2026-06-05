@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sirius AI Haber</string>
+    <string name="home_title">Sirius Haber</string>
+    <string name="search_description">Ara</string>
+    <string name="notifications_description">Bildirimler</string>
+    <string name="settings_description">Ayarlar</string>
+    <string name="breaking_news">Son Dakika</string>
+    <string name="refresh">Yenile</string>
+    <string name="no_news_found">Haber bulunamadı.</string>
+</resources>
